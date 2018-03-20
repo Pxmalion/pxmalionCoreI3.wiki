@@ -1,8 +1,6 @@
-
-# menu tree
+# PxmalionCoreI3 lcd2004 menu tree
 
 ```shell 
-
 |
 ├───Main 
 ├───Info screen
